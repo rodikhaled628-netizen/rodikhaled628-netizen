@@ -1,29 +1,27 @@
-## Hi there, I'm Roudaina Khaled 👋
+# Hi there, I'm Roudaina Khaled 👋
 
-**Junior Back-End Developer (PHP & Laravel)** | **MIS Graduate**
+**Junior Back-End Developer (PHP & Laravel) | MIS Graduate**
 
 I am a Management Information Systems graduate from Alexandria, Egypt, passionate about building reliable web applications, RESTful APIs, and database architectures. Currently focusing on back-end development with Laravel while sharpening my front-end skills in responsive web design.
 
 ---
 
 ### 🛠️ Tech Stack & Tools
-
-* **Back-End:** PHP, Laravel, RESTful APIs, Laravel Sanctum
-* **Database:** MySQL, Database Design & Relationships
-* **Front-End:** HTML5, CSS3, Responsive Design, JavaScript (Basics)
-* **Tools & Workflow:** Git, GitHub, Postman, VS Code, XAMPP
+- **Back-End:** PHP, Laravel, RESTful APIs, Laravel Sanctum
+- **Database:** MySQL, Database Design & Relationships
+- **Front-End:** HTML5, CSS3 (Flexbox, CSS Grid, Responsive Design), JavaScript
+- **Tools & Workflow:** Git, GitHub, Postman, VS Code, XAMPP
 
 ---
 
 ### 📌 Featured Projects
-
-* **DALILAK:** An Arabic web-based guide for government services with normalized search functionality.
-* **NINETY NINE:** A responsive e-commerce showcase for streetwear apparel built with HTML, CSS, and JavaScript.
+- **DALILAK:** An Arabic web-based guide for Egyptian government services with normalized search functionality — [Live Demo](https://rodikhaled628-netizen.github.io/Dalilak-government-services/)
+- **NINETY NINE:** A responsive e-commerce showcase for streetwear apparel built with HTML, CSS, and JavaScript — [Live Demo](https://rodikhaled628-netizen.github.io/ninety-nine-store/)
+- **UI Design Showcase:** A curated portfolio hub featuring 6 responsive web interfaces, CSS Grid layouts, and glassmorphic components — [Live Demo](https://rodikhaled628-netizen.github.io/ui-showcase/)
 
 ---
 
 ### 📫 Connect With Me
-
-* **Location:** Alexandria, Egypt
-* **Email:** rodikhaled628@gmail.com
-* **LinkedIn:** [Roudaina Khaled](https://www.linkedin.com/in/roudaina-khaled-15807530b)
+- **Location:** Alexandria, Egypt
+- **LinkedIn:** [linkedin.com/in/roudaina-khaled-15807530b](https://www.linkedin.com/in/roudaina-khaled-15807530b)
+- **Email:** rodikhaled628@gmail.com
