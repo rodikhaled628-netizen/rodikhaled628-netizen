@@ -19,6 +19,7 @@ I am a Management Information Systems graduate from Alexandria, Egypt, passionat
 - **NINETY NINE:** A responsive e-commerce showcase for streetwear apparel built with HTML, CSS, and JavaScript — [Live Demo](https://rodikhaled628-netizen.github.io/ninety-nine-store/)
 - **UI Design Showcase:** A curated portfolio hub featuring 6 responsive web interfaces, CSS Grid layouts, and glassmorphic components — [Live Demo](https://rodikhaled628-netizen.github.io/ui-showcase/)
 - **StreetWear E-Commerce API:** A RESTful Back-End API built with PHP & Laravel for product catalog management and Sanctum authentication — [Source Code](https://github.com/rodikhaled628-netizen/StreetWear-api)
+- - **Task Management API:** A secure RESTful Back-End API built with PHP, Laravel, and Sanctum authentication for task CRUD operations — [Source Code](https://github.com/rodikhaled628-netizen/task-api)
 
 ---
 
